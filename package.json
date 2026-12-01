@@ -1,0 +1,21 @@
+{
+  "name": "astro",
+  "version": "2.0.0",
+  "description": "Classic Asteroids arcade game modernized with TypeScript, HTML5 Canvas 2D, and Web Audio API.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
