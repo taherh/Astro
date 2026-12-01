@@ -1,7 +1,10 @@
+node_modules/
+dist/
+.netlify/
+.env
+.env.*
+.DS_Store
 *~
 *.map
-html/js/*
-!html/js/README
-html/lib/
 *.komodoproject
 .komodotools

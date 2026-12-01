@@ -1,10 +1,33 @@
-Astro
-=====
+# Astro
 
-Simple Asteroids clone written with HTML5 APIs (Web Audio and Canvas) and Coffeescript.
+Modernized HTML5 Asteroids clone built with **Vite**, **TypeScript**, **HTML5 Canvas 2D**, and the **Web Audio API**.
 
-Primary goal: to test out the new HTML5 APIs and the Fabric.js library for Canvas.
+## Features
 
-Requires latest version of Google Chrome (FireFox doesn't yet support Web Audio)
+- Native HTML5 Canvas 2D rendering with HiDPI scaling and starfield backdrop
+- Standard Web Audio API sound engine with user-gesture autoplay unlock and mute toggle
+- Keyboard (`Arrow` keys / `WASD` + `Space`, `P` Pause, `R` Reset, `M` Mute) and touch controls
+- Score, asteroid counter, and persistent `localStorage` best score
 
-Try it at http://games.taherh.org/astro/
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Build & Typecheck
+
+```bash
+npm run typecheck
+npm run build
+npm run preview
+```
+
+## Deployment
+
+Configured for static deployment on Netlify via `netlify.toml` (`npm run build` → `dist/`).
+
+## Assets & License
+
+Code is licensed under [LICENSE](LICENSE). Image and sound asset credits are listed in [src/assets/ASSETS_LICENSE](src/assets/ASSETS_LICENSE).
